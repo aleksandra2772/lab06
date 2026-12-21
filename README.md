@@ -1,7 +1,9 @@
 # Лабораторная работа №6. Анализ платформенного решения (CMS/low-code)
 
 **Вариант:** 8
+
 **Платформа:** Google AppSheet
+
 **Учебный цифровой продукт:** «Сервис учёта оборудования и заявок»
 
 ## Состав работы
@@ -10,7 +12,7 @@
 |---|---|
 | [report/analysis.md](report/analysis.md) | Аналитический отчёт (разделы 1–7) |
 | [images/product_scheme.svg](images/product_scheme.svg) | Логическая схема цифрового продукта |
-| [images/interface_example.svg](images/interface_example.svg) | Учебный макет интерфейса (не скриншот AppSheet) |
+| [images/interface_example.svg](images/interface_example.svg) | Учебный макет интерфейса |
 
 ## Содержание отчёта
 
