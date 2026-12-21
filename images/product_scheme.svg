@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#4a5f78"/>
+    </marker>
+    <style>
+      .b{fill:#f3f6fb;stroke:#4a5f78;stroke-width:1.5}
+      .x{fill:#fff8e6;stroke:#b08a2e;stroke-width:1.5;stroke-dasharray:6 4}
+      .t{font-size:13px;fill:#1c2733;text-anchor:middle}
+      .h{font-size:15px;font-weight:bold;fill:#1c2733}
+      .s{font-size:11px;fill:#55606c}
+      .l{stroke:#4a5f78;stroke-width:1.5;fill:none;marker-end:url(#a)}
+      .lab{font-size:11px;fill:#33404d;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="920" height="360" fill="#ffffff"/>
+  <text x="20" y="26" class="h">Логическая схема сервиса учёта оборудования и заявок на AppSheet</text>
+
+  <rect class="b" x="20" y="60" width="140" height="50" rx="8"/><text class="t" x="90" y="90">Сотрудник</text>
+  <rect class="b" x="20" y="180" width="140" height="50" rx="8"/><text class="t" x="90" y="210">Техник</text>
+
+  <rect class="b" x="240" y="40" width="200" height="50" rx="8"/><text class="t" x="340" y="70">Список оборудования</text>
+  <rect class="b" x="240" y="120" width="200" height="50" rx="8"/><text class="t" x="340" y="150">Форма «Новая заявка»</text>
+  <rect class="b" x="240" y="200" width="200" height="50" rx="8"/><text class="t" x="340" y="230">Панель заявок</text>
+  <text class="s" x="240" y="272">Представления приложения</text>
+
+  <rect class="b" x="520" y="40" width="190" height="50" rx="8"/><text class="t" x="615" y="70">Таблица «Оборудование»</text>
+  <rect class="b" x="520" y="120" width="190" height="50" rx="8"/><text class="t" x="615" y="150">Таблица «Заявки»</text>
+  <text class="s" x="520" y="272">Данные (источник — предположение)</text>
+
+  <rect class="b" x="520" y="200" width="190" height="50" rx="8"/><text class="t" x="615" y="230">Бот автоматизации</text>
+  <rect class="x" x="750" y="200" width="150" height="50" rx="8"/><text class="t" x="825" y="222">Внешний</text><text class="t" x="825" y="238">обработчик*</text>
+  <rect class="x" x="750" y="290" width="150" height="40" rx="8"/><text class="t" x="825" y="315">Канал мессенджера*</text>
+
+  <path class="l" d="M160 80 L240 65"/>
+  <path class="l" d="M160 90 L240 145"/>
+  <path class="l" d="M160 205 L240 225"/>
+  <path class="l" d="M440 65 L520 65"/>
+  <path class="l" d="M440 145 L520 145"/>
+  <path class="l" d="M440 225 L520 165"/>
+  <path class="l" d="M615 120 L615 92"/>
+  <text class="lab" x="660" y="108">Ref</text>
+  <path class="l" d="M615 170 L615 198"/>
+  <text class="lab" x="672" y="188">событие</text>
+  <path class="l" d="M710 225 L748 225"/>
+  <text class="lab" x="729" y="215">webhook</text>
+  <path class="l" d="M825 250 L825 288"/>
+
+  <text class="s" x="20" y="350">* Внешние компоненты и предположения. Учебная модель, внутренняя инфраструктура AppSheet не показана.</text>
+</svg>
