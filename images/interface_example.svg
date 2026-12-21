@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="DejaVu Sans, Arial, sans-serif">
   <rect width="820" height="400" fill="#ffffff"/>
   <text x="20" y="26" font-size="17" font-weight="bold" fill="#1c2733">Учебный макет интерфейса сервиса</text>
-  
+
 
   <rect x="20" y="60" width="780" height="320" rx="8" fill="#ffffff" stroke="#9aa7b5"/>
   <rect x="20" y="60" width="780" height="44" rx="8" fill="#e8eef6"/>
